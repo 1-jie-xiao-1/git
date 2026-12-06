@@ -1,0 +1,10 @@
+# 日志
+*.log
+
+# 工具生成的临时内容
+.screenshots/
+*.tmp
+
+# 系统文件
+Thumbs.db
+.DS_Store
